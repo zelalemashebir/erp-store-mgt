@@ -1,0 +1,88 @@
+/* Professional Form Layout */
+.form-container {
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  border: 1px solid #e1e4e8;
+}
+
+.form-title {
+  font-size: 24px;
+  color: #1a202c;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+
+/* Fixes the "mismatch position" */
+.input-group {
+  display: flex;
+  flex-direction: column; /* Label on top of input */
+  gap: 18px;              /* Space between label and box */
+  margin-bottom: 20px;   /* Space between fields */
+  text-align: left;
+}
+
+.input-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #4a5568;
+}
+
+/* Standardized inputs */
+.custom-input {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 15px;
+  border: 1.5px solid #cbd5e0;
+  border-radius: 8px;
+  box-sizing: border-box; /* Keeps padding inside the box */
+  transition: border-color 0.2s;
+}
+
+.custom-input:focus {
+  outline: none;
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+/* Item Row Alignment */
+.item-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+  align-items: center;
+}
+
+.item-name-box { flex: 3; }
+.item-qty-box { flex: 1; }
+
+.btn-add {
+  background: #f8fafc;
+  border: 1px solid #cbd5e0;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.btn-submit {
+  width: 100%;
+  background-color: #48bb78;
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-submit:hover {
+  background-color: #38a169;
+}
